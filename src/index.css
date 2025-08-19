@@ -1,0 +1,202 @@
+*{
+  box-sizing: border-box;
+ }
+ 
+ html{
+     height: 100%;
+ }
+ 
+ body{
+     block-size: 100%;
+     font-family: "Inter", sans-serif;
+     font-optical-sizing: auto;
+     margin: 0;
+ }
+ 
+ #root{
+     height: 100%;
+     display: flex;
+     flex-direction: column;
+     margin: 0;
+ }
+
+ /* Navigation layout */
+ 
+.site-nav{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2.5em 1.5em;
+  background-color: #FFF7ED;
+  height: 15%;
+  max-height: 120px;
+}
+
+.nav-contents{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 80%;
+  max-width: 800px;
+}
+
+.link-container{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1em;
+}
+
+/* Home page Layout */
+
+.hero-section{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex: 1 0 auto;
+  padding: 1.5em;
+  background-image: url("/public/van-life-assets/hero-mountains.png");
+  background-color: rgba(0, 0, 0, 0.4);
+  background-blend-mode: overlay;
+  background-size: cover;
+}
+
+.hero-content-container{
+  display: flex;
+  flex-direction: column;
+  max-width: 800px;
+}
+
+.home-cta{
+  background-color: #FF8C38;
+  border: none;
+  padding-top: 1em;
+  padding-bottom: 1em;
+}
+
+/* About page layout */
+
+.camper-star-van{
+  width: 100%;
+  max-height: 320px;
+  object-fit: cover;
+}
+
+.about-headline-and-copy-container, .about-subheadline-and-cta-container{
+  margin: 0 2em 0 2em;
+}
+
+.about-content-container{
+  display: flex;
+  flex-direction: column;
+  flex: 1 0 auto;
+  padding-bottom: 3.375em;
+}
+
+.about-body-copy-paragraph-one{
+  margin-bottom: 1em;
+}
+
+.about-body-copy-paragraph-two{
+    margin-bottom: 3.375em;
+}
+
+.about-subheadline-and-cta-container{
+  background-color: #FFCC8D;
+  padding: 2em;
+  border-radius: .5em;
+}
+
+.about-subheadline-and-cta-container button{
+  background-color: #252525;
+  padding: .875em 1.25em; 
+  border-radius: .5em;
+}
+
+/* Footer layout */
+
+.site-footer{
+  display: flex;
+  height: 10%;
+  max-height: 4.5em;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  background-color: #252525;
+}
+
+/* Navigation typography */
+
+.link-container a{
+  text-decoration: none;
+  font-size: 1em;
+  font-weight: 600;
+  color: #4D4D4D;
+}
+
+.logo{
+  font-size: 1.5em;
+  font-weight: 900;
+  letter-spacing: .25px;
+  color: #000;
+  text-decoration: none;
+}
+
+/* Footer typography */
+
+.site-footer{
+  color: #AAAAAA;
+  font-size: .875rem;
+}
+
+
+/* Home page typography */
+
+.hero-content-container h1{
+  font-size: 2em;
+  font-weight: 800;
+  color: #FFFFFF;
+  margin-bottom: .75em;
+}
+
+.hero-content-container p{
+  color: #FFFFFF;
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: 3.375rem;
+}
+
+.home-cta{
+  color: #FFFFFF;
+  font-size: 1em;
+  font-weight: 700;
+  border-radius: 5px;
+}
+
+/* About page typography */
+
+.about-headline{
+  font-size: 2em;
+  font-weight: 700;
+  margin: 1.5em 0 1em 0;
+  padding: 0;
+}
+
+.about-body-copy-paragraph-one, .about-body-copy-paragraph-two{
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5em;
+}
+
+.about-subheadline-and-cta-container h2{
+  font-size: 1.5rem;
+  line-height: 2rem;
+  margin-bottom: 1.5em;
+}
+
+.about-subheadline-and-cta-container button{
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  color: #FFFFFF;
+}
