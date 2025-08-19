@@ -107,7 +107,7 @@
   border-radius: .5em;
 }
 
-.about-subheadline-and-cta-container button{
+.about-subheadline-and-cta-container .link-button{
   background-color: #252525;
   padding: .875em 1.25em; 
   border-radius: .5em;
@@ -171,6 +171,8 @@
   font-size: 1em;
   font-weight: 700;
   border-radius: 5px;
+  text-align: center;
+  text-decoration: none;
 }
 
 /* About page typography */
@@ -194,9 +196,10 @@
   margin-bottom: 1.5em;
 }
 
-.about-subheadline-and-cta-container button{
+.about-subheadline-and-cta-container .link-button{
   font-family: "Inter", sans-serif;
   font-weight: 700;
   font-size: 1rem;
   color: #FFFFFF;
+  text-decoration: none;
 }

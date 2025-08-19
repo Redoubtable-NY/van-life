@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import vanCamper from '../../public/van-life-assets/about-van-camper.png'
 
 export default function About(){
@@ -13,7 +14,7 @@ export default function About(){
         </div>
         <div className='about-subheadline-and-cta-container'>
             <h2>Your destination is waiting.<br />Your van is ready.</h2>
-            <button>Explore our vans</button>
+            <Link to="/vans" className='link-button'>Explore our vans</Link>
         </div>
       </section>
       <footer className='site-footer'>

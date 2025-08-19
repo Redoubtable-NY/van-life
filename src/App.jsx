@@ -4,6 +4,8 @@ import { BrowserRouter, Routes, Route, Link} from 'react-router-dom'
 import About from './pages/about.jsx'
 import Home from './pages/home.jsx'
 
+import "./server.js"
+
 function App() {
   return (
     <BrowserRouter>
