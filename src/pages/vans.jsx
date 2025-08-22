@@ -13,7 +13,7 @@ export default function Vans(){
 
     const vanOptions = vans.map((van) => {
         
-        const upperCaseVanType = `${van.type.substring(0,1).toUpperCase() + van.type.substring(1)}`
+        const titleCaseVanType = `${van.type.substring(0,1).toUpperCase() + van.type.substring(1)}`
 
         const isSimple = van.type === "simple"
         const isRugged = van.type === "rugged"
@@ -31,7 +31,7 @@ export default function Vans(){
                     <img src={van.imageUrl} className="van-hero-shot"/>
                     <div className="model-plus-tag-container">
                         <p className="model-name">{van.name}</p>
-                        <div className={classNames}>{upperCaseVanType}</div>
+                        <div className={classNames}>{titleCaseVanType}</div>
                     </div>
                     <div className="model-rental-price-container">
                         <p className="cost">${van.price}</p>
