@@ -4,6 +4,7 @@ import { BrowserRouter, Routes, Route, Link} from 'react-router-dom'
 import About from './pages/about.jsx'
 import Home from './pages/home.jsx'
 import Vans from './pages/vans.jsx'
+import VanDetail from './pages/vanDetail.jsx'
 
 import "./server.js"
 
@@ -22,7 +23,8 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />}/>
         <Route path="/about" element={<About />}/>
-        <Route path="/vans" element={<Vans />}/>
+        <Route path="/vans/" element={<Vans />}/>
+        <Route path="/vans/:id" element={<VanDetail />}/>
       </Routes>
     </BrowserRouter>
   )

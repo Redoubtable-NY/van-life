@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
-
+import { Link } from "react-router-dom"
+import { clsx } from "clsx"
 
 export default function Vans(){
     const [vans, setVans] = useState([])
@@ -11,18 +12,33 @@ export default function Vans(){
     }, [])
 
     const vanOptions = vans.map((van) => {
+        
+        const upperCaseVanType = `${van.type.substring(0,1).toUpperCase() + van.type.substring(1)}`
+
+        const isSimple = van.type === "simple"
+        const isRugged = van.type === "rugged"
+        const isLuxury = van.type === "luxury"
+
+        const classNames = clsx("model-tag",{
+            "simple": isSimple,
+            "rugged": isRugged,
+            "luxury": isLuxury
+        })
+
         return(
-            <div key={van.id} className="van-container">
-                <img src={van.imageUrl} className="van-hero-shot"/>
-                <div className="model-plus-tag-container">
-                    <p className="model-name">{van.name}</p>
-                    <div className="model-tag">{van.type}</div>
+            <Link to={`/vans/${van.id}`} key={van.id}>
+                <div className="van-container">
+                    <img src={van.imageUrl} className="van-hero-shot"/>
+                    <div className="model-plus-tag-container">
+                        <p className="model-name">{van.name}</p>
+                        <div className={classNames}>{upperCaseVanType}</div>
+                    </div>
+                    <div className="model-rental-price-container">
+                        <p className="cost">${van.price}</p>
+                        <p className="cost-interval">/day</p>
+                    </div>
                 </div>
-                <div className="model-rental-price-container">
-                    <p className="cost">{van.price}</p>
-                    <p className="cost-interval">/day</p>
-                </div>
-            </div>
+            </Link>
 
         )
     })
@@ -31,7 +47,7 @@ export default function Vans(){
         <>
             <section className="van-choices">
                 <header className="van-header">
-                    <h1>Vans page goes here 🚐</h1>
+                    <h1>Explore our van options</h1>
                 </header>
                 <section className="van-choices-container">
                     {vanOptions}
