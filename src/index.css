@@ -172,6 +172,65 @@
   margin-bottom: 2.5em;
 }
 
+/* Van details page layout */
+
+.van-detail-view-container{
+  display: flex;
+  flex-direction: column;
+  flex: 1 0 auto;
+  align-items: center;
+  padding: 2.5em 1.5em 5em 1.5em;
+  background-color: #FFF7ED;
+} 
+
+.van-detail-view-container .van-deep-dive-rental-details .van-detail-view-hero-shot{
+  max-width: 600px;
+}
+
+.van-deep-dive-rental-details{
+  display: flex;
+  flex-direction: column;
+}
+
+.van-deep-dive-story{
+  max-width: 600px;
+}
+
+.van-deep-dive-type, .van-deep-dive-rental-details h1, .van-deep-dive-price-and-interval{
+  padding: 0;
+  margin: 0;
+}
+
+.van-deep-dive-type{
+  padding: .5em .75rem;
+  border-radius: .25em;
+  width: fit-content;
+}
+
+.van-deep-dive-rental-details h1{
+  margin-top: 0.625em;
+  margin-bottom: .5em;
+  letter-spacing: .02em;
+}
+
+.van-deep-dive-price-and-interval{
+  margin-bottom: 1rem;
+}
+
+.van-deep-dive-story{
+  line-height: 1.5em;
+  margin: 0 0 1.5em 0;
+}
+
+.van-detail-view-cta{
+  padding-top: 1em;
+  padding-bottom: 1em;
+  border: none;
+  background-color: #FF8C38;
+  border-radius: 4px;
+  width: 100%;
+}
+
 /* Navigation typography */
 
 .link-container a{
@@ -310,8 +369,46 @@
 
 .luxury{
   background-color: #161616;
+  color: #FFEAD0;
 }
 
 .rugged{
   background-color: #115E59;
+  color: #FFEAD0;
+}
+
+/* Van details page typography */
+
+.van-deep-dive-type{
+  margin-top: 3em;
+  font-weight: 600;
+  font-size: 1em;
+}
+
+.van-deep-dive-rental-details h1{
+  font-size: 2em;
+}
+
+.van-deep-dive-price-and-interval{
+  font-size: 1.5em;
+  font-weight: 700;
+  color: #161616;
+}
+
+.van-deep-dive-price-and-interval span{
+  font-weight: 300;
+  color: #161616;
+}
+
+.van-deep-dive-story{
+  font-size: 16px;
+  font-weight: 500;
+  color: #161616;
+}
+
+.van-detail-view-cta{
+  font-family: "Inter", sans-serif;
+  font-size: 1.125rem;
+  color: #FFFFFF;
+  font-weight: 700;
 }

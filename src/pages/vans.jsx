@@ -26,9 +26,13 @@ export default function Vans(){
         })
 
         return(
-            <Link to={`/vans/${van.id}`} key={van.id}>
+            <Link 
+                to={`/vans/${van.id}`} 
+                key={van.id}
+                aria-label={`View details for ${van.name}, priced at $${van.price} per day.`}
+            >
                 <div className="van-container">
-                    <img src={van.imageUrl} className="van-hero-shot"/>
+                    <img src={van.imageUrl} className="van-hero-shot" alt={`Image of ${van.name}`}/>
                     <div className="model-plus-tag-container">
                         <p className="model-name">{van.name}</p>
                         <div className={classNames}>{titleCaseVanType}</div>
@@ -49,9 +53,9 @@ export default function Vans(){
                 <header className="van-header">
                     <h1>Explore our van options</h1>
                 </header>
-                <section className="van-choices-container">
+                { vans.length < 1 ? <p className="loader">Loading...</p> : <section className="van-choices-container">
                     {vanOptions}
-                </section>
+                </section>}
             </section>
             <footer className='site-footer'>
             <div className='footer-contents'>
